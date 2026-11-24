@@ -1,0 +1,14 @@
+# Unity generated folders and files
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Build/
+Builds/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.unityproj
