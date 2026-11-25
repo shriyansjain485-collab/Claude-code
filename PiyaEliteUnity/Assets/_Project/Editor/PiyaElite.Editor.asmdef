@@ -1,0 +1,14 @@
+{
+    "name": "PiyaElite.Editor",
+    "rootNamespace": "PiyaElite.EditorTools",
+    "references": ["PiyaElite.Core", "PiyaElite.Runtime"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

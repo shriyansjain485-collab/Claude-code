@@ -1,0 +1,14 @@
+{
+    "name": "PiyaElite.Tests.Editor",
+    "rootNamespace": "PiyaElite.Tests",
+    "references": ["PiyaElite.Core", "PiyaElite.Runtime", "PiyaElite.Editor", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
