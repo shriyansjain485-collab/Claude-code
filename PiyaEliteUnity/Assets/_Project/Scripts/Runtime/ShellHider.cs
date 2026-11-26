@@ -1,5 +1,3 @@
-using System;
-using System.Collections.Generic;
 using UnityEngine;
 
 namespace PiyaElite.Runtime
@@ -14,8 +12,26 @@ namespace PiyaElite.Runtime
 
         public string ShellName => $"Shell_{flatName}_F{floor}";
 
-        void OnEnable() { Apply(true); }
-        void OnDisable() { Apply(false); }
+        // Looking objects up while Unity is still activating this one trips an engine assertion, so the lookup is deferred:
+        // to Start in play mode, to the next editor tick in edit mode.
+        void OnEnable()
+        {
+#if UNITY_EDITOR
+            if (!Application.isPlaying) UnityEditor.EditorApplication.delayCall += DeferredHide;
+#endif
+        }
+
+        void Start() { if (Application.isPlaying) Apply(true); }
+
+        void OnDisable() { if (hidden != null) hidden.SetActive(true); }
+
+#if UNITY_EDITOR
+        void DeferredHide()
+        {
+            if (this == null || !isActiveAndEnabled || !gameObject.scene.IsValid() || !gameObject.scene.isLoaded) return;
+            Apply(true);
+        }
+#endif
 
         public void Apply(bool hide)
         {
