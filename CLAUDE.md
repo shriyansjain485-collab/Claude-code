@@ -75,6 +75,7 @@ visual: none | <description or Canva link>
 | `/repurpose` | Turn one piece (talk, blog, post, podcast) into many |
 | `/engage` | Draft replies to comments/DMs and a daily engagement list |
 | `/weekly-review` | Summarise performance and set next week's focus |
+| `/vastu-expert` | Vastu Shastra analysis of a floor plan / plot / office: what's good, what's bad, score, fixes, corrected layout. Separate from the brand pipeline; reports go in `vastu/reports/` |
 
 ## Visuals
 

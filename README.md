@@ -25,6 +25,7 @@ Day to day:
 | Reply to comments or DMs | `/engage company <paste comments>` |
 | See what's working | `/weekly-review` |
 | Rethink positioning | "Ask the brand-strategist to..." |
+| Vastu check of a floor plan | `/vastu-expert <plan image or description>` (give the north direction) |
 
 ## How it's organised
 
@@ -37,6 +38,7 @@ content/calendar.md     the plan
 content/ideas → drafts → approved → published
 content/engagement/     daily reply drafts and engagement lists
 reports/                strategy docs and weekly reviews (drop analytics exports in reports/data/)
+vastu/                  layouts/ (floor plans you share) and reports/ (Vastu analyses)
 ```
 
 ## Posting and visuals
